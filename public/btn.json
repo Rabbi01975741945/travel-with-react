@@ -1,0 +1,15 @@
+[
+    {
+        "id":"1",
+        "category":"Buss + 100"
+    },
+    {
+        "id":"2",
+        "category":"Train - 200"
+    },
+    {
+        "id":"3",
+        "category":"Flight + 500"
+    }
+
+]

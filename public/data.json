@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/QFxWY68d/channel-3582081-1920.jpg",
+    "place": "Paris, France",
+    "price": 1200,
+    "description": "Explore the city of love with its iconic Eiffel Tower, world-class museums, and romantic Seine River cruises."
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/k66yyQTm/japan-4524260-1920.jpg",
+    "place": "Tokyo, Japan",
+    "price": 1500,
+    "description": "A perfect blend of tradition and technology, Tokyo offers neon-lit skyscrapers, ancient temples, and sushi experiences."
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/PsLc33dH/four-seasons-2083682-1920.jpg",
+    "place": "Maldives",
+    "price": 2000,
+    "description": "Relax in luxurious overwater villas, crystal-clear waters, and coral reefs perfect for diving and snorkeling."
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/606SSdRb/buildings-1850129-1920.jpg",
+    "place": "New York City, USA",
+    "price": 1000,
+    "description": "The city that never sleeps—Times Square, Central Park, Broadway shows, and world-class dining await."
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/YFqhgn2t/tindari-7276929-1920.jpg",
+    "place": "Rome, Italy",
+    "price": 1100,
+    "description": "Step back in time with ancient ruins like the Colosseum, Vatican City treasures, and authentic Italian cuisine."
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co.com/vCJ24PWJ/elephants-8253675-1920.jpg",
+    "place": "Cape Town, South Africa",
+    "price": 1300,
+    "description": "A breathtaking mix of mountains, beaches, and vineyards with the iconic Table Mountain as its backdrop."
+  }
+]
